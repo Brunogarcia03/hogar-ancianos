@@ -1,0 +1,41 @@
+2026/05/20-11:56:07.908 70fc Reusing MANIFEST C:\Users\bruno\Desktop\trabajo\hogar-ancianos\apps\bot\session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/20-11:56:07.909 70fc Recovering log #366
+2026/05/20-11:56:07.910 70fc Reusing old log C:\Users\bruno\Desktop\trabajo\hogar-ancianos\apps\bot\session\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000366.log 
+2026/05/20-11:56:07.910 70fc Delete type=2 #365
+2026/05/20-11:56:16.389 67ec Manual compaction at level-0 from '\x00\x16\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x17\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/20-11:56:16.393 67ec Level-0 table #371: started
+2026/05/20-11:56:16.400 67ec Level-0 table #371: 122952 bytes OK
+2026/05/20-11:56:16.403 67ec Delete type=0 #366
+2026/05/20-11:56:16.404 67ec Manual compaction at level-0 from '\x00\x18\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x19\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/20-11:56:16.424 67ec Level-0 table #373: started
+2026/05/20-11:56:16.431 67ec Level-0 table #373: 14198 bytes OK
+2026/05/20-11:56:16.433 67ec Delete type=0 #370
+2026/05/20-11:56:16.434 4734 Manual compaction at level-0 from '\x00\x14\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at '\x00\x144\x02\x01\x0d\x00W\x00A\x00V\x00e\x00r\x00s\x00i\x00o\x00n\x00B\x00a\x00s\x00e' @ 1791592 : 0
+2026/05/20-11:56:16.434 4734 Compacting 1@0 + 1@1 files
+2026/05/20-11:56:16.442 4734 Generated table #374@0: 3094 keys, 61091 bytes
+2026/05/20-11:56:16.442 4734 Compacted 1@0 + 1@1 files => 61091 bytes
+2026/05/20-11:56:16.443 4734 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/20-11:56:16.444 4734 Delete type=2 #373
+2026/05/20-11:56:16.444 4734 Manual compaction at level-0 from '\x00\x144\x02\x01\x0d\x00W\x00A\x00V\x00e\x00r\x00s\x00i\x00o\x00n\x00B\x00a\x00s\x00e' @ 1791592 : 0 .. '\x00\x15\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/20-11:56:16.446 4734 Level-0 table #376: started
+2026/05/20-11:56:16.460 4734 Level-0 table #376: 821 bytes OK
+2026/05/20-11:56:16.462 4734 Delete type=2 #371
+2026/05/20-11:56:16.462 4734 Delete type=0 #372
+2026/05/20-11:56:16.463 4734 Manual compaction at level-0 from '\x00\x15\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x16\x00\x00\x00' @ 0 : 0; will stop at '\x00\x15\x00\x00\xc8\x13\x00l\x00r\x00u\x00-\x00m\x00e\x00d\x00i\x00a\x00-\x00m\x00e\x00t\x00a\x00-\x00i\x00n\x00f\x00o' @ 1791637 : 0
+2026/05/20-11:56:16.464 4734 Compacting 1@0 + 1@1 files
+2026/05/20-11:56:16.469 4734 Generated table #377@0: 3074 keys, 60769 bytes
+2026/05/20-11:56:16.469 4734 Compacted 1@0 + 1@1 files => 60769 bytes
+2026/05/20-11:56:16.471 4734 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/20-11:56:16.471 4734 Delete type=2 #376
+2026/05/20-11:56:16.472 4734 Manual compaction at level-0 from '\x00\x15\x00\x00\xc8\x13\x00l\x00r\x00u\x00-\x00m\x00e\x00d\x00i\x00a\x00-\x00m\x00e\x00t\x00a\x00-\x00i\x00n\x00f\x00o' @ 1791637 : 0 .. '\x00\x16\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/05/20-11:56:16.473 4734 Level-0 table #379: started
+2026/05/20-11:56:16.486 4734 Level-0 table #379: 504 bytes OK
+2026/05/20-11:56:16.488 4734 Delete type=2 #374
+2026/05/20-11:56:16.488 4734 Delete type=0 #375
+2026/05/20-11:56:16.488 4734 Manual compaction at level-0 from '\x00\x19\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x19\x00\x00\xc8\x0d\x00l\x00o\x00c\x00a\x00l\x00_\x00s\x00t\x00o\x00r\x00a\x00g\x00e' @ 1791662 : 0
+2026/05/20-11:56:16.489 4734 Compacting 1@0 + 1@1 files
+2026/05/20-11:56:16.494 4734 Generated table #380@0: 3053 keys, 60444 bytes
+2026/05/20-11:56:16.494 4734 Compacted 1@0 + 1@1 files => 60444 bytes
+2026/05/20-11:56:16.495 4734 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/20-11:56:16.496 4734 Delete type=2 #379
+2026/05/20-11:56:16.496 4734 Manual compaction at level-0 from '\x00\x19\x00\x00\xc8\x0d\x00l\x00o\x00c\x00a\x00l\x00_\x00s\x00t\x00o\x00r\x00a\x00g\x00e' @ 1791662 : 0 .. '\x00\x1a\x00\x00\x00' @ 0 : 0; will stop at (end)
